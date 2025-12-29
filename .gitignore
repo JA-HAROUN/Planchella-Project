@@ -1,0 +1,16 @@
+# Secrets
+client_secret_*.json
+.env
+*.key
+
+# Node / Java / common junk
+node_modules/
+dist/
+build/
+target/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

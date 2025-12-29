@@ -1,0 +1,204 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Modern system font stack - like GitHub, Facebook */
+  /* --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  --font-wide-bold: var(--font-main); */
+
+  --font-main: "Montserrat", sans-serif;
+  --font-wide-bold: 'BBH Sans Hegarty';
+  /* Optimized font sizes - cleaner hierarchy */
+  --font-size-xs: 0.8rem;
+  /* 12px - Small labels */
+  --font-size-sm: 0.875rem;
+  /* 14px - Body text */
+  --font-size-base: 1rem;
+  /* 16px - Base */
+  --font-size-med: 1.25rem;
+  /* 18px - Emphasized text */
+  --font-size-lg: 1.75rem;
+  /* 24px - Section headers */
+  --font-size-xl: 2rem;
+  /* 32px - Page titles */
+  --font-size-2xl: 2.5rem;
+  /* 40px - Hero text */
+
+  /* Optimized font sizes - cleaner hierarchy */
+  /* --font-size-xs: 0.75rem; */
+  /* 12px - Small labels */
+  /* --font-size-sm: 0.875rem; */
+  /* 14px - Body text */
+  /* --font-size-base: 1rem; */
+  /* 16px - Base */
+  /* --font-size-md: 1.125rem; */
+  /* 18px - Emphasized text */
+  /* --font-size-lg: 1.5rem; */
+  /* 24px - Section headers */
+  /* --font-size-xl: 2rem; */
+  /* 32px - Page titles */
+  /* --font-size-2xl: 2.5rem; */
+  /* 40px - Hero text */
+  --event-type-font-size: 1rem;
+
+  --primary-color-dark: rgb(73, 16, 139);
+  --primary-color-light: rgb(126, 48, 225);
+  --secondary-color-mid: #6B7280;
+  --text-color-dark: #1F2937;
+  --text-color-medium: #374151;
+  --text-color-light: #6B7280;
+  --text-color-muted: #9CA3AF;
+  --border-color-light: #E5E7EB;
+  --bg-white: #FFFFFF;
+  --bg-light: #FAFBFC;
+  --bg-gray: #F3F4F6;
+  --billboard-bg-light: rgb(190, 173, 219);
+  --notification-color: #DB4437;
+  --circular-radius: 999rem;
+  --blob-radius: 1.2rem;
+  --radius-med: 0.5rem;
+  --radius-lg: 1rem;
+
+  --card-color-light: rgb(255, 255, 255);
+  --card-shadow: 0px 0px 4px 1px rgba(0, 0, 0, 0.15);
+  --dark-shadow: 0 0 4px 2px rgba(0, 0, 0, 0.25);
+  --card-shadow-hover-color: rgba(0, 0, 0, 0.25);
+  --box-focus-shadow: 0 0 0 3px rgba(126, 48, 225, 0.1);
+
+  --top-bar-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
+  --top-bar-inline-margin: 0.75rem;
+  --top-bar-color: rgba(255, 255, 255);
+  --top-bar-btn-font-size: 2.5rem;
+
+  --logo-height: 3.5rem;
+  --logo: url('../public/logo.png');
+  --logo-aspect-ratio: 27/9;
+
+
+  --pic-hover-width: 11rem;
+  --pic-container-side: 5rem;
+
+  --inactive-color-light: rgba(195, 195, 195, 0.202);
+  --highlight-color: rgba(118, 118, 118, 0.178);
+  --textbox-hover-bg-color: rgba(255, 255, 255, 0.682);
+  --textbox-border: 2px solid var(--highlight-color);
+  --textbox-border-hover: 3px solid rgba(118, 118, 118, 0.418);
+
+  --button-border: 2px solid var(--highlight-color);
+  --button-border-hover: 2px solid rgba(82, 35, 172, 0.42);
+
+  --pic-border: 2px solid var(--primary-color-dark);
+
+  --searchbox-height: 4rem;
+  --searchbox-width: 20rem;
+
+
+  --padding-x-sm: 0.25rem;
+  --padding-sm: 0.5rem;
+  --padding-med: 0.75rem;
+  --padding-lg: 1.2rem;
+  --padding-x-lg: 2rem;
+  --gap-sm: 1rem;
+  --gap-md: 1.25rem;
+  --gap-lg: 1.5rem;
+  --gap-xl: 2rem;
+  --billboard-padding: 4rem;
+
+  --hackathon-color: #9160ed;
+  --release-color: #DB4437;
+  --contest-color: #eaa703;
+
+  /* Modern Gradients for Visual Hierarchy */
+  --gradient-primary: linear-gradient(135deg, #7E30E1 0%, #6B16D6 100%);
+  --gradient-accent: linear-gradient(135deg, #A78BFA 0%, #7E30E1 100%);
+  --gradient-surface: linear-gradient(to bottom, rgba(255, 255, 255, 0.95) 0%, rgba(250, 251, 252, 0.95) 100%);
+
+  /* Enhanced Shadow System for Depth */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-glow: 0 0 20px rgba(126, 48, 225, 0.3);
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+
+}
+
+
+/* Fast pulsing for snappy feel - 800ms total */
+@keyframes pulsing {
+  0% {
+    transform: scale(1.0);
+    box-shadow: 0 0 0 0 rgba(126, 48, 225, 0.4);
+  }
+
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 8px rgba(126, 48, 225, 0);
+  }
+
+  100% {
+    transform: scale(1.0);
+    box-shadow: 0 0 0 0 rgba(126, 48, 225, 0.4);
+  }
+}
+
+/* Removed slow 3s float - too sluggish */
+
+
+
+@media (max-width: 700px) {
+  :root {
+    --logo: url('../public/logo-no-txt.png');
+    --logo-aspect-ratio: 1;
+    --logo-height: 2.5rem;
+
+    --top-bar-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
+    --top-bar-inline-margin: 0.75rem;
+    --top-bar-color: rgba(255, 255, 255);
+    --top-bar-btn-font-size: 2rem;
+    --searchbox-width: 10rem;
+
+    --pic-container-side: 4.25rem;
+    --pic-hover-width: 4.25rem;
+    --billboard-padding: 2rem;
+
+    --font-size-x-sm: 0.5rem;
+    --font-size-sm: 1rem;
+    --font-size-med: 1.25rem;
+    --font-size-lg: 1.5rem;
+    --font-size-x-lg: 2rem;
+  }
+}
+
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-main), sans-serif;
+  background: #FFFFFF;
+  /* Remove purple gradient, use clean white */
+  /* Note: relative to public root */
+  /* background-position: center; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  /* No more animated background */
+}
